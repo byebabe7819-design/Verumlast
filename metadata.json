@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Verum Omnis",
+  "description": "AI Forensics for Truth - A stateless, constitutional forensic engine for evidence analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
